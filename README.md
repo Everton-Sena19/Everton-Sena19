@@ -1,4 +1,5 @@
 ## ## 👨🏼‍💻Everton Sena
+
 # 👋 Hi, I'm Everton Brogni de Sena
 
 💻 Front-End Developer in training  
@@ -36,7 +37,7 @@ Technology inspires me because it combines creativity, logic, and innovation. I 
 
 ## 📂 Projects
 
-🔹 **Eventora-Sena**  
+🔹 **Eventon-Sena**  
 A crypto-related project currently under development.
 
 🔹 **First JavaScript Project**  
@@ -64,8 +65,8 @@ Simple applications built during my learning journey in front-end development.
 ## 🌎 Connect with me
 
 - GitHub: https://github.com/Everton-Sena19
-- LinkedIn: (add your LinkedIn here)
-
+- LinkedIn: https://www.linkedin.com/in/everton-brogni-sena/
+  
 ---
 
 ⭐ Always learning, building new projects, and improving my skills as a developer.

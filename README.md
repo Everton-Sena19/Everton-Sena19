@@ -11,29 +11,27 @@
 
 I'm currently studying and building projects as a Front-End Developer.
 
-My main focus is learning and improving my skills with:
+My main focus is improving my skills with:
 
 - HTML
 - CSS
 - JavaScript
 - React
 
+I'm also studying Artificial Intelligence and Business Automation while practicing programming every day through projects and coding challenges.
 
-At the moment, I’m studying Artificial Intelligence and Business Automation while practicing programming every day through projects and coding challenges.
-
-Technology caught my attention because of how it combines creativity, logic, and innovation. I enjoy learning new things, solving problems, and turning ideas into real applications.
+Technology inspires me because it combines creativity, logic, and innovation. I enjoy solving problems and transforming ideas into real applications.
 
 ---
 
 ## 🛠️ Technologies I'm Learning
 
 <p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45"/>
 </p>
-
 
 ---
 
@@ -46,7 +44,7 @@ A crypto-related project currently under development.
 Exercises and small projects created while learning JavaScript fundamentals.
 
 🔹 **Learning Projects**  
-Simple applications built as part of my learning journey in front-end development.
+Simple applications built during my learning journey in front-end development.
 
 ---
 
@@ -58,11 +56,20 @@ Simple applications built as part of my learning journey in front-end developmen
 
 ---
 
-## 🌎 Connect with me
+## 👀 Profile Visitors
 
-- GitHub: https://github.com/Everton-Sena19
-- LinkedIn: https://www.linkedin.com/in/everton-brogni-sena/
+![Visitor Count](https://komarev.com/ghpvc/?username=Everton-Sena19&color=blue)
 
 ---
 
-⭐ I'm always learning, building new projects, and improving my skills as a developer.
+## 🌎 Connect with me
+
+- GitHub: https://github.com/Everton-Sena19
+- LinkedIn: (add your LinkedIn here)
+
+---
+
+⭐ Always learning, building new projects, and improving my skills as a developer.
+
+
+

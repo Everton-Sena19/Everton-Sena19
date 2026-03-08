@@ -1,86 +1,68 @@
 ## ## 👨🏼‍💻Everton Sena
-My name is Everton Brogni de Sena, I'm 45 years old and I'm from Santa Catarina. I completed high school at Colégio Meridiano, developing technical skills in Sales and Communication, Business Management, and the Execution of Electrical Works and Projects.
 
-Currently, I am a Front-End programmer, learning and creating projects with HTML, CSS, Javascript, and React. I am pursuing an MBA in Open Applications and a degree in Artificial Intelligence and Business Automation at Dev Club and Faculdade Sírius.
+# 👋 Hi, I'm Everton Brogni de Sena
 
-I fell in love with technology because I saw how much it can stimulate creativity, innovate, and transform the world we live in.
+💻 Front-End Developer in training  
+🚀 Passionate about technology, creativity, and building things on the web  
+
+---
+
+## 🚀 About Me
+
+I'm currently studying and building projects as a Front-End Developer.
+
+My main focus is learning and improving my skills with:
+
+- HTML
+- CSS
+- JavaScript
+- React
 
 
-  <p align="left">
-    <a href="https://github.com/Everton-Sena19?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/Everton-Sena19?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/Everton-Sena19?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/Everton-Sena19?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
+At the moment, I’m studying Artificial Intelligence and Business Automation while practicing programming every day through projects and coding challenges.
+
+Technology caught my attention because of how it combines creativity, logic, and innovation. I enjoy learning new things, solving problems, and turning ideas into real applications.
+
+---
+
+## 🛠️ Technologies I'm Learning
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40"/>
 </p>
 
----
-
-*** Languages ​​and Technologies
-
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<br>
-<br>
 
 ---
 
-🤖 Statistics
+## 📂 Projects
 
-[![Everton-Sena19](https://github-readme-stats.vercel.app/api?username=Everton-Sena19)](https://github.com/anuraghazra/github-readme-stats)
+🔹 **Eventora-Sena**  
+A crypto-related project currently under development.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Everton-Sena19)](https://github.com/anuraghazra/github-readme-stats)
-                   
-<!--
-**Everton-Sena19/Everton-Sena19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔹 **First JavaScript Project**  
+Exercises and small projects created while learning JavaScript fundamentals.
 
-Here are some ideas to get you started:
+🔹 **Learning Projects**  
+Simple applications built as part of my learning journey in front-end development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Everton-Sena19&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Everton-Sena19&layout=compact&theme=radical)
+
+---
+
+## 🌎 Connect with me
+
+- GitHub: https://github.com/Everton-Sena19
+- LinkedIn: https://www.linkedin.com/in/everton-brogni-sena/
+
+---
+
+⭐ I'm always learning, building new projects, and improving my skills as a developer.

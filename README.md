@@ -1,5 +1,4 @@
 ## ## 👨🏼‍💻Everton Sena
-
 # 👋 Hi, I'm Everton Brogni de Sena
 
 💻 Front-End Developer in training  
@@ -70,6 +69,4 @@ Simple applications built during my learning journey in front-end development.
 ---
 
 ⭐ Always learning, building new projects, and improving my skills as a developer.
-
-
 
